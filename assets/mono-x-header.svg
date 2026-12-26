@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080A0E"/><stop offset="1" stop-color="#151C25"/></linearGradient><linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00E5FF"/><stop offset="1" stop-color="#6AF1FF"/></linearGradient></defs>
+<rect width="1600" height="560" fill="url(#bg)"/>
+<g opacity=".15" stroke="#8E95A5" stroke-width="1"><path d="M0 112H1600M0 448H1600M160 0V560M1440 0V560"/><path d="M0 280H1600" stroke-dasharray="6 10"/></g>
+<g transform="translate(150 125) scale(2.5)" fill="none" stroke="url(#cyan)" stroke-width="7" stroke-linejoin="miter"><path d="M9 88V12H34L59 42L87 12H112L67 62L106 88H78L58 73L38 88H9Z"/><path d="M23 70V31H28L57 66L95 27H101L63 74"/></g>
+<text x="570" y="250" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="14">MONO - X</text>
+<text x="578" y="320" fill="#8E95A5" font-family="Arial,sans-serif" font-size="26" letter-spacing="7">FUTURE SYSTEMS &amp; INNOVATION</text>
+<rect x="578" y="370" width="250" height="4" fill="#00E5FF"/>
+<text x="578" y="430" fill="#8E95A5" font-family="monospace" font-size="20" letter-spacing="5">STEAM CLIENT THEME / 0.12.0</text>
+<text x="1510" y="515" text-anchor="end" fill="#596270" font-family="monospace" font-size="14" letter-spacing="3">DEEP OBSIDIAN / ELECTRIC CYAN</text>
+</svg>

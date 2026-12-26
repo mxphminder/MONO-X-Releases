@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs><radialGradient id="bg" cx="50%" cy="42%" r="75%"><stop stop-color="#17222C"/><stop offset="1" stop-color="#080A0E"/></radialGradient><linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00E5FF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<g opacity=".18" fill="none" stroke="#8E95A5"><circle cx="600" cy="400" r="270"/><circle cx="600" cy="400" r="220"/><path d="M140 400H1060M600 70V730M310 110L890 690M890 110L310 690" stroke-dasharray="7 13"/></g>
+<g transform="translate(350 190) scale(4.1)" fill="none" stroke="url(#cyan)" stroke-width="6" stroke-linejoin="miter"><path d="M9 88V12H34L59 42L87 12H112L67 62L106 88H78L58 73L38 88H9Z"/><path d="M23 70V31H28L57 66L95 27H101L63 74"/></g>
+<text x="600" y="710" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="12">MONO - X</text>
+<text x="600" y="765" text-anchor="middle" fill="#8E95A5" font-family="monospace" font-size="18" letter-spacing="5">FUTURE SYSTEMS &amp; INNOVATION</text>
+</svg>
